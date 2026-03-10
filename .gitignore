@@ -1,0 +1,4 @@
+venv/
+dataset/
+archive (16).zip
+__pycache__/
